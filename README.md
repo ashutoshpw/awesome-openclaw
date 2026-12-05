@@ -63,6 +63,8 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Configuration](https://docs.openclaw.ai/gateway/configuration) - Configure models channels tools agents and Gateway behavior. 🎖️
 
+- [Beam](https://github.com/openclaw/beam) - Official CLI for reviewing cleaning and transferring coding-agent conversations into OpenClaw or other supported harnesses. 🎖️
+
 - [ClawSweeper](https://github.com/openclaw/clawsweeper) - Official self-hostable maintenance bot for reviewing OpenClaw issues and pull requests and routing guarded repair close and automerge workflows. 🎖️
 
 - [Crabbox](https://github.com/openclaw/crabbox) - Official CLI and optional coordinator for syncing an OpenClaw working tree to local cloud or delegated runners and executing auditable development workflows. 🎖️
@@ -127,11 +129,17 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Feishu OpenClaw](https://github.com/AlexAnys/feishu-openclaw) - Feishu and Lark channel and integration plugin.
 
+- [Fluxer for OpenClaw](https://github.com/reisball/fluxer-for-openclaw) - Native Fluxer channel plugin for OpenClaw with multi-bot routing DMs attachments voice messages commands and per-account access controls.
+
 - [OpenClaw QQ bot](https://github.com/tencent-connect/openclaw-qqbot) - QQ channel connector for OpenClaw.
+
+- [OpenClaw/Claude Protocol](https://github.com/laststance/ocp) - Community bridge that creates named two-way links between OpenClaw agent sessions and running Claude Code sessions.
 
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
 
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
+
+- [Parakeet Local Dictation for OpenClaw](https://github.com/hannesrudolph/openclaw-parakeet) - Community beta plugin for one-click local Parakeet speech-to-text dictation across macOS Windows and Linux.
 
 - [ESP OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Official ESP-IDF component and examples for running ESP32 boards as paired OpenClaw Nodes with reconnect command dispatch provisioning and room-node UI support. 🎖️
 
