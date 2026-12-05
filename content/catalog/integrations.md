@@ -23,9 +23,17 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · community · free · active`; last verified 2026-08-12. [repository](https://github.com/AlexAnys/feishu-openclaw)
   - Risk: Channel credentials enable outbound messages and data access.
 
+- [Fluxer for OpenClaw](https://github.com/reisball/fluxer-for-openclaw) - Native Fluxer channel plugin for OpenClaw with multi-bot routing DMs attachments voice messages commands and per-account access controls.
+  - Metadata: `channel-plugin · community · free · active`; last verified 2026-12-05. [repository](https://github.com/reisball/fluxer-for-openclaw)
+  - Risk: Fluxer bot credentials can receive and send messages reactions voice and attachments and multi-account routing can expose content to the wrong community or agent; use pairing allowlists mention requirements dedicated bot identities and restricted media settings.
+
 - [OpenClaw QQ bot](https://github.com/tencent-connect/openclaw-qqbot) - QQ channel connector for OpenClaw.
   - Metadata: `integration · community · free · active`; last verified 2026-08-12. [repository](https://github.com/tencent-connect/openclaw-qqbot)
   - Risk: Messaging credentials and outbound delivery require review.
+
+- [OpenClaw/Claude Protocol](https://github.com/laststance/ocp) - Community bridge that creates named two-way links between OpenClaw agent sessions and running Claude Code sessions.
+  - Metadata: `agent-bridge · community · free · watch`; last verified 2026-12-05. [repository](https://github.com/laststance/ocp)
+  - Risk: Linked messages can directly start agent turns in either runtime and the Claude Code channel requires an experimental development flag; keep the local listener on loopback protect link files and Gateway environment credentials use dedicated sessions and treat inbound agent text as untrusted.
 
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
   - Metadata: `integration · third-party · free · active`; last verified 2026-09-05. [repository](https://github.com/Tencent/openclaw-weixin)
@@ -36,6 +44,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
   - Metadata: `voice-plugin · community · paid · active`; last verified 2026-10-31. [repository](https://github.com/TristanBrotherton/openclaw-voice-call-realtime)
   - Risk: Twilio and OpenAI credentials enable billable calls live audio DTMF transcripts recordings and optional calendar or Home Assistant changes through a public webhook; enforce caller verification spending limits consent and recording law retention controls and confirmation for consequential actions.
+
+- [Parakeet Local Dictation for OpenClaw](https://github.com/hannesrudolph/openclaw-parakeet) - Community beta plugin for one-click local Parakeet speech-to-text dictation across macOS Windows and Linux.
+  - Metadata: `voice-plugin · community · free · watch`; last verified 2026-12-05. [repository](https://github.com/hannesrudolph/openclaw-parakeet)
+  - Risk: Setup downloads and executes uv Python ffmpeg backends and large model weights and the plugin processes microphone audio through a shared local worker; review download sources disk and memory use local worker exposure and the separate licenses for Parakeet and optional Nemotron weights.
 
 ## Hardware
 

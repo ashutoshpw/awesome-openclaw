@@ -34,6 +34,10 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 ## Development
 
+- [Beam](https://github.com/openclaw/beam) - Official CLI for reviewing cleaning and transferring coding-agent conversations into OpenClaw or other supported harnesses. 🎖️
+  - Metadata: `session-handoff · official · free · active`; last verified 2026-12-05. [repository](https://github.com/openclaw/beam)
+  - Risk: Beam reads local coding-session history and optional attachments then uploads reviewed packets to an authenticated Gateway; cleaning cannot guarantee removal of every secret or file metadata and release or continuation can start a new agent turn so inspect packets use least-privilege credentials and separate Gateways for isolation.
+
 - [ClawSweeper](https://github.com/openclaw/clawsweeper) - Official self-hostable maintenance bot for reviewing OpenClaw issues and pull requests and routing guarded repair close and automerge workflows. 🎖️
   - Metadata: `repository-maintenance · official · free · active`; last verified 2026-09-26. [repository](https://github.com/openclaw/clawsweeper)
   - Risk: Operators grant repository model and optional Cloudflare credentials and the service can publish reviews create repair branches close items and merge eligible pull requests; restrict target profiles preserve proposal and apply gates and test policies before enabling writes.
