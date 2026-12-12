@@ -121,6 +121,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Composio for OpenClaw](https://github.com/ComposioHQ/openclaw-plugin) - Composio-maintained plugin that connects OpenClaw to hosted MCP tools for reading and acting across more than one thousand external applications.
 
+- [Peekaboo](https://github.com/openclaw/Peekaboo) - Official macOS CLI menu-bar app and MCP server for screen capture accessibility inspection native UI automation and agent-driven multi-step workflows. 🎖️
+
 - [ZenRows for OpenClaw](https://github.com/ZenRows/openclaw-zenrows) - ZenRows-maintained plugin that connects OpenClaw to hosted web fetching extraction batch and browser-automation tools through the vendor MCP server.
 
 - [DingTalk OpenClaw Connector](https://github.com/DingTalk-Real-AI/dingtalk-openclaw-connector) - Vendor-maintained channel plugin for OpenClaw messaging documents tasks sheets calendars reports and multi-agent routing in DingTalk.
@@ -133,7 +135,11 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
 
+- [imsg](https://github.com/openclaw/imsg) - Official macOS CLI and JSON-RPC bridge for reading watching and sending iMessage and SMS through the local Messages database and Messages app automation. 🎖️
+
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
+
+- [wacli](https://github.com/openclaw/wacli) - Official scriptable WhatsApp client that pairs as a linked device and provides local SQLite sync search sending chat management multi-account and read-only automation modes. 🎖️
 
 - [ESP OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Official ESP-IDF component and examples for running ESP32 boards as paired OpenClaw Nodes with reconnect command dispatch provisioning and room-node UI support. 🎖️
 
@@ -161,6 +167,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Apple PIM](https://github.com/omarshahine/apple-pim) - macOS OpenClaw plugin for reading and changing Calendar Reminders Contacts and Mail through native Swift tools with per-domain and per-profile access controls.
 
+- [gog](https://github.com/openclaw/gogcli) - Official scriptable CLI for Google Workspace services with structured output scoped OAuth dry-run allowlists read-only MCP access and explicit write controls. 🎖️
+
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
 
 - [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
@@ -179,9 +187,13 @@ Model Context Protocol servers and adapters that can complement agent workflows.
 
 - [Worklittle Jobs MCP](https://mcp.worklittle.com/) - Search over 4 million jobs with visa salary and distance filters for Claude Cursor ChatGPT OpenClaw and Hermes swipe to apply in your AI app and save roles to a Worklittle account.
 
+- [MCPorter](https://github.com/openclaw/mcporter) - Official runtime and CLI for discovering authenticating invoking and composing HTTP and stdio MCP servers from scripts generated CLIs and agents. 🎖️
+
 ## Agents
 
 Agent orchestration, personas, and workspace customization.
+
+- [acpx](https://github.com/openclaw/acpx) - Official headless Agent Client Protocol client for persistent sessions one-shot runs permissions machine-readable output and flows across OpenClaw and other coding-agent adapters. 🎖️
 
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
 

@@ -5,6 +5,10 @@ Agent orchestration, personas, and workspace customization.
 
 ## Orchestration
 
+- [acpx](https://github.com/openclaw/acpx) - Official headless Agent Client Protocol client for persistent sessions one-shot runs permissions machine-readable output and flows across OpenClaw and other coding-agent adapters. 🎖️
+  - Metadata: `agent-protocol-client · official · free · watch`; last verified 2026-11-07. [repository](https://github.com/openclaw/acpx)
+  - Risk: acpx launches and authenticates local agent CLIs can grant filesystem shell and external-service permissions and persists session and flow state; pin compatible adapters keep approval policies restrictive inspect flow actions and protect project and session data.
+
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
   - Metadata: `multi-agent-platform · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/agentscope-ai/AgentTeams)
   - Risk: Installation deploys an AI gateway Matrix object storage containers and optional Kubernetes resources and holds model infrastructure and admin credentials; optional Docker socket access workers tool execution shared files and public Matrix exposure require strict tenant network storage and approval controls.
