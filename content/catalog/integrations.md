@@ -35,6 +35,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · third-party · free · active`; last verified 2026-09-05. [repository](https://github.com/Tencent/openclaw-weixin)
   - Risk: QR authorization stores reusable login credentials locally and the plugin can receive and send messages media and typing state through Tencent services; isolate accounts and sessions and protect tokens.
 
+- [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+  - Metadata: `integration · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/WecomTeam/wecom-openclaw-plugin)
+  - Risk: WeCom bot and agent credentials can expose enterprise chats contacts files mail calendars meetings and documents while tools can send messages and create update or delete business data; use pairing allowlists scoped accounts path restrictions and least privilege.
+
 ## Communication
 
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
@@ -106,6 +110,12 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
   - Metadata: `skill · community · free · active`; last verified 2026-10-31. [repository](https://github.com/keithvassallomt/openclaw-nextcloud)
   - Risk: The Nextcloud app password permits broad personal-data reads and selected writes including shares moves deletes and calendar or task changes; use a dedicated least-privilege account keep confirmations enabled protect exported results and retain server backups.
+
+## Smart Home
+
+- [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+  - Metadata: `home-assistant-addon · community · free · active`; last verified 2026-10-24. [repository](https://github.com/techartdev/OpenClawHomeAssistant)
+  - Risk: The add-on stores model and channel credentials inside persistent Home Assistant storage and can run skills browser automation and network commands; optional router SSH access and exposed Gateway or terminal endpoints can control devices and external systems so restrict permissions network reachability and backups.
 
 ## Travel
 

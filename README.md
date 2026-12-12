@@ -131,6 +131,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
 
+- [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
 
 - [ESP OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Official ESP-IDF component and examples for running ESP32 boards as paired OpenClaw Nodes with reconnect command dispatch provisioning and room-node UI support. 🎖️
@@ -161,6 +163,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
 
+- [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+
 - [Trip.com trip-deals](https://github.com/Trip-com-Group/trip-deals-plugin) - Trip.com-maintained declarative plugin and remote MCP server for read-only hotel and flight search with results linking to Trip.com for booking.
 
 ## MCP
@@ -178,6 +182,8 @@ Model Context Protocol servers and adapters that can complement agent workflows.
 ## Agents
 
 Agent orchestration, personas, and workspace customization.
+
+- [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
 
 - [Builderz Labs Mission Control](https://github.com/builderz-labs/mission-control) - Self-hosted cross-runtime control plane for dispatching reviewing and scheduling agent work while tracking OpenClaw sessions skills memory activity and spend.
 
@@ -209,9 +215,13 @@ Packaging, hosting, isolation, and secure remote operations.
 
 - [OpenClaw on AWS with Bedrock](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) - AWS sample CloudFormation deployment for running OpenClaw on EC2 with Amazon Bedrock IAM authentication SSM access monitoring and optional public ingress. 💵
 
+- [OpenClaw Railway Template](https://github.com/arjunkomath/openclaw-railway-template) - One-click Railway template with password-protected onboarding persistent state reverse-proxied Gateway access device approval recovery tools and automated upstream version updates. 💵
+
 - [OpenClaw Ansible](https://github.com/openclaw/openclaw-ansible) - Ansible-based deployment support. 🎖️
 
 - [Docker deployment](https://docs.openclaw.ai/install/docker) - Run OpenClaw in a containerized environment. 🎖️
+
+- [OpenClaw for Coolify](https://github.com/coollabsio/openclaw) - Maintained multi-architecture Docker images for running OpenClaw with persistent state authenticated proxying health checks optional browser automation and automated upstream updates.
 
 - [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw) - Reference stack for running OpenClaw and other supported agents inside NVIDIA OpenShell sandboxes with managed inference network policy snapshots and lifecycle operations.
 
@@ -254,6 +264,8 @@ Memory, session, context, and observability resources.
 - [Mem0 OpenClaw integration](https://docs.mem0.ai/integrations/openclaw) - Persistent memory integration for OpenClaw. 💵
 
 - [Memory documentation](https://docs.openclaw.ai/concepts/memory) - Official memory context and persistence guidance. 🎖️
+
+- [Memory LanceDB Pro](https://github.com/CortexReach/memory-lancedb-pro) - Local-first OpenClaw memory plugin with LanceDB hybrid retrieval multi-scope isolation automatic capture recall a management CLI and optional reflection and dreaming flows.
 
 - [Honcho for OpenClaw](https://github.com/plastic-labs/openclaw-honcho) - Plastic Labs plugin that captures participant-scoped conversation memory in Honcho and injects cross-session context search and reasoning tools into OpenClaw.
 
