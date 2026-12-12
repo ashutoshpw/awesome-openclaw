@@ -9,6 +9,10 @@ Agent orchestration, personas, and workspace customization.
   - Metadata: `multi-agent-platform · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/agentscope-ai/AgentTeams)
   - Risk: Installation deploys an AI gateway Matrix object storage containers and optional Kubernetes resources and holds model infrastructure and admin credentials; optional Docker socket access workers tool execution shared files and public Matrix exposure require strict tenant network storage and approval controls.
 
+- [Builderz Labs Mission Control](https://github.com/builderz-labs/mission-control) - Self-hosted cross-runtime control plane for dispatching reviewing and scheduling agent work while tracking OpenClaw sessions skills memory activity and spend.
+  - Metadata: `agent-control-plane · third-party · free · watch`; last verified 2026-10-31. [repository](https://github.com/builderz-labs/mission-control)
+  - Risk: Mission Control stores agent state transcripts workspace data and API keys and can dispatch tasks install skills create schedules call webhooks write OpenClaw configuration and connect runtime gateways; keep alpha deployments private apply hardened networking restrict workspace integrations and back up the database.
+
 - [Multi-agent documentation](https://docs.openclaw.ai/concepts/multi-agent) - Official guidance for configuring multiple agents. 🎖️
   - Metadata: `documentation · official · free · active`; last verified 2026-08-12.
   - Risk: Multiple agents increase routing and permission complexity.

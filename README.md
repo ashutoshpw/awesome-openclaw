@@ -75,8 +75,6 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Model providers](https://docs.openclaw.ai/concepts/model-providers) - Configure hosted and local model providers for OpenClaw. 🎖️
 
-- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Self-hosted offline monitoring dashboard for OpenClaw agents charting token usage per model session activity and 7-day trends.
-
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
 
 - [Installation](https://docs.openclaw.ai/install) - Official installer package Docker Nix and platform deployment paths. 🎖️
@@ -121,6 +119,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Apify for OpenClaw](https://github.com/apify/apify-openclaw-plugin) - Vendor-maintained plugin that lets OpenClaw discover and run Apify Actors and collect resulting datasets.
 
+- [Composio for OpenClaw](https://github.com/ComposioHQ/openclaw-plugin) - Composio-maintained plugin that connects OpenClaw to hosted MCP tools for reading and acting across more than one thousand external applications.
+
 - [ZenRows for OpenClaw](https://github.com/ZenRows/openclaw-zenrows) - ZenRows-maintained plugin that connects OpenClaw to hosted web fetching extraction batch and browser-automation tools through the vendor MCP server.
 
 - [DingTalk OpenClaw Connector](https://github.com/DingTalk-Real-AI/dingtalk-openclaw-connector) - Vendor-maintained channel plugin for OpenClaw messaging documents tasks sheets calendars reports and multi-agent routing in DingTalk.
@@ -132,6 +132,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
 
 - [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+
+- [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
 
 - [ESP OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Official ESP-IDF component and examples for running ESP32 boards as paired OpenClaw Nodes with reconnect command dispatch provisioning and room-node UI support. 🎖️
 
@@ -147,6 +149,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [CSGLite](https://github.com/OpenCSGs/csglite) - Cross-platform local inference platform with an OpenAI-compatible API and one-click OpenClaw installation model selection configuration and launch.
 
+- [OpenClaw Scaleway Provider](https://github.com/scaleway/openclaw-provider) - Scaleway-maintained provider plugin that adds API-key onboarding live Generative APIs model discovery and model selection to OpenClaw.
+
+- [Pollinations for OpenClaw](https://github.com/pollinations/openclaw) - Pollinations-maintained setup that installs a dedicated model-provider key live model catalog and media-generation skill into an existing OpenClaw deployment with rollback support.
+
 - [Vultr Model Provider for OpenClaw](https://github.com/vultr/model-provider-openclaw) - Vultr-maintained provider plugin that adds live Vultr Serverless Inference model discovery and model selection to OpenClaw. 💵
 
 - [OpenClaw Kitchen Sink](https://github.com/openclaw/kitchen-sink) - Official credential-free plugin fixture and readable boilerplate covering the public OpenClaw plugin API surface. 🎖️
@@ -155,7 +161,11 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Apple PIM](https://github.com/omarshahine/apple-pim) - macOS OpenClaw plugin for reading and changing Calendar Reminders Contacts and Mail through native Swift tools with per-domain and per-profile access controls.
 
+- [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
+
 - [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+
+- [Trip.com trip-deals](https://github.com/Trip-com-Group/trip-deals-plugin) - Trip.com-maintained declarative plugin and remote MCP server for read-only hotel and flight search with results linking to Trip.com for booking.
 
 ## MCP
 
@@ -174,6 +184,8 @@ Model Context Protocol servers and adapters that can complement agent workflows.
 Agent orchestration, personas, and workspace customization.
 
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
+
+- [Builderz Labs Mission Control](https://github.com/builderz-labs/mission-control) - Self-hosted cross-runtime control plane for dispatching reviewing and scheduling agent work while tracking OpenClaw sessions skills memory activity and spend.
 
 - [Multi-agent documentation](https://docs.openclaw.ai/concepts/multi-agent) - Official guidance for configuring multiple agents. 🎖️
 
@@ -218,6 +230,8 @@ Packaging, hosting, isolation, and secure remote operations.
 - [HelmForge OpenClaw chart](https://github.com/helmforgedev/charts/tree/main/charts/openclaw) - Helm chart for a persistent authenticated OpenClaw Gateway with restrictive defaults backups observability and recovery support.
 
 - [OpenClaw Enterprise](https://github.com/openclaw/openclaw-enterprise) - Official open-source control plane for deploying and managing persistent OpenClaw and Codex agents with namespaces IAM secrets revisions audit events and Kubernetes isolation. 🎖️
+
+- [OpenClaw Kubernetes Operator](https://github.com/stubbi/openclaw-operator) - Kubernetes operator that reconciles hardened persistent and observable OpenClaw instances from a declarative custom resource with lifecycle and self-configuration controls.
 
 - [Nix OpenClaw](https://github.com/openclaw/nix-openclaw) - Nix packaging and deployment support. 🎖️
 
@@ -282,8 +296,6 @@ Security policy, hardening, disclosure, and trust resources.
 - [CC Safety Net](https://github.com/kenryu42/cc-safety-net) - Local pre-execution guard that blocks destructive shell and file operations and common secret-access attempts through a native OpenClaw plugin with configurable offline policies.
 
 - [ClawSec](https://github.com/prompt-security/clawsec) - Security skill suite with signed advisory intelligence guarded installation checks configuration-drift detection and OpenClaw environment audits.
-
-- [GoPlus AgentGuard](https://github.com/GoPlusSecurity/agentguard) - Vendor-maintained guard that scans OpenClaw skills and plugins and evaluates tool calls against local policies with a trust registry and scheduled patrols.
 
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first security layer that inventories OpenClaw configuration channels skills and MCP servers and evaluates managed MCP package actions against policy with approvals and receipts.
 
