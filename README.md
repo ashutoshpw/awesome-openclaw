@@ -73,13 +73,15 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Crabpot](https://github.com/openclaw/crabpot) - Official compatibility dashboard and test harness that pins community plugins and probes them against current OpenClaw contracts before API drift reaches plugin authors. 🎖️
 
+- [gitcrawl](https://github.com/openclaw/gitcrawl) - Official local-first GitHub issue and pull-request crawler with SQLite search clustering embeddings terminal browsing and portable or cloud archive modes. 🎖️
+
+- [Octopool](https://github.com/openclaw/octopool) - Official shared GitHub read relay and Cloudflare cache that pools organization-authenticated identities for agents and command-line clients. 🎖️
+
 - [Plugins](https://docs.openclaw.ai/plugins) - Extend OpenClaw with installable plugins and plugin-provided capabilities. 🎖️
 
 - [OpenClaw Manager (OCM)](https://github.com/openclaw/ocm) - Official local control plane for creating isolating upgrading snapshotting and supervising multiple OpenClaw environments and their runtimes. 🎖️
 
 - [Model providers](https://docs.openclaw.ai/concepts/model-providers) - Configure hosted and local model providers for OpenClaw. 🎖️
-
-- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Self-hosted offline monitoring dashboard for OpenClaw agents charting token usage per model session activity and 7-day trends.
 
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
 
@@ -125,6 +127,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Apify for OpenClaw](https://github.com/apify/apify-openclaw-plugin) - Vendor-maintained plugin that lets OpenClaw discover and run Apify Actors and collect resulting datasets.
 
+- [Composio for OpenClaw](https://github.com/ComposioHQ/openclaw-plugin) - Composio-maintained plugin that connects OpenClaw to hosted MCP tools for reading and acting across more than one thousand external applications.
+
+- [Peekaboo](https://github.com/openclaw/Peekaboo) - Official macOS CLI menu-bar app and MCP server for screen capture accessibility inspection native UI automation and agent-driven multi-step workflows. 🎖️
+
 - [ZenRows for OpenClaw](https://github.com/ZenRows/openclaw-zenrows) - ZenRows-maintained plugin that connects OpenClaw to hosted web fetching extraction batch and browser-automation tools through the vendor MCP server.
 
 - [DingTalk OpenClaw Connector](https://github.com/DingTalk-Real-AI/dingtalk-openclaw-connector) - Vendor-maintained channel plugin for OpenClaw messaging documents tasks sheets calendars reports and multi-agent routing in DingTalk.
@@ -135,11 +141,25 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
 
+- [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+
 - [ClickClack](https://github.com/openclaw/clickclack) - Official self-hostable team chat for people bots and OpenClaw agents with web desktop CLI SDK and realtime API surfaces. 🎖️
+
+- [imsg](https://github.com/openclaw/imsg) - Official macOS CLI and JSON-RPC bridge for reading watching and sending iMessage and SMS through the local Messages database and Messages app automation. 🎖️
 
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
 
+- [wacli](https://github.com/openclaw/wacli) - Official scriptable WhatsApp client that pairs as a linked device and provides local SQLite sync search sending chat management multi-account and read-only automation modes. 🎖️
+
+- [discrawl](https://github.com/openclaw/discrawl) - Official local-first Discord crawler that archives guild history and recoverable desktop-cache messages in SQLite for offline search SQL and terminal browsing. 🎖️
+
+- [imsgcrawl](https://github.com/openclaw/imsgcrawl) - Official read-only Apple Messages crawler that snapshots the local database into a searchable archive with bounded chat message and contact-export commands. 🎖️
+
+- [slacrawl](https://github.com/openclaw/slacrawl) - Official local-first Slack crawler that mirrors API exports or desktop-cache data into SQLite for search reporting read-only SQL and controlled archive sharing. 🎖️
+
 - [telecrawl](https://github.com/openclaw/telecrawl) - Official local-first Telegram Desktop archive CLI with offline search import media recovery and encrypted Git backup workflows. 🎖️
+
+- [wacrawl](https://github.com/openclaw/wacrawl) - Official read-only WhatsApp Desktop archive tool for importing searching slicing and backing up local message history with encrypted receipts. 🎖️
 
 - [Clawgo](https://github.com/openclaw/clawgo) - Official minimal Linux and Raspberry Pi node client for OpenClaw Gateway pairing transcript events chat subscriptions local speech and optional channel delivery. 🎖️
 
@@ -159,6 +179,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [CSGLite](https://github.com/OpenCSGs/csglite) - Cross-platform local inference platform with an OpenAI-compatible API and one-click OpenClaw installation model selection configuration and launch.
 
+- [OpenClaw Scaleway Provider](https://github.com/scaleway/openclaw-provider) - Scaleway-maintained provider plugin that adds API-key onboarding live Generative APIs model discovery and model selection to OpenClaw.
+
 - [Pollinations for OpenClaw](https://github.com/pollinations/openclaw) - Pollinations-maintained setup that installs a dedicated model-provider key live model catalog and media-generation skill into an existing OpenClaw deployment with rollback support.
 
 - [Vultr Model Provider for OpenClaw](https://github.com/vultr/model-provider-openclaw) - Vultr-maintained provider plugin that adds live Vultr Serverless Inference model discovery and model selection to OpenClaw. 💵
@@ -167,13 +189,21 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [notcrawl](https://github.com/openclaw/notcrawl) - Official local-first Notion crawler that mirrors desktop API or targeted MCP data into searchable SQLite and normalized Markdown archives. 🎖️
 
+- [photoscrawl](https://github.com/openclaw/photoscrawl) - Official macOS crawler that builds a local searchable evidence-backed SQLite archive from an Apple Photos library for agent context. 🎖️
+
 - [OpenClaw Kitchen Sink](https://github.com/openclaw/kitchen-sink) - Official credential-free plugin fixture and readable boilerplate covering the public OpenClaw plugin API surface. 🎖️
 
 - [OpenClaw plugin SDK](https://docs.openclaw.ai/plugins/building-plugins) - Official guide for building plugins and extending OpenClaw. 🎖️
 
 - [Apple PIM](https://github.com/omarshahine/apple-pim) - macOS OpenClaw plugin for reading and changing Calendar Reminders Contacts and Mail through native Swift tools with per-domain and per-profile access controls.
 
+- [gog](https://github.com/openclaw/gogcli) - Official scriptable CLI for Google Workspace services with structured output scoped OAuth dry-run allowlists read-only MCP access and explicit write controls. 🎖️
+
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
+
+- [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+
+- [Trip.com trip-deals](https://github.com/Trip-com-Group/trip-deals-plugin) - Trip.com-maintained declarative plugin and remote MCP server for read-only hotel and flight search with results linking to Trip.com for booking.
 
 ## MCP
 
@@ -187,9 +217,15 @@ Model Context Protocol servers and adapters that can complement agent workflows.
 
 - [Worklittle Jobs MCP](https://mcp.worklittle.com/) - Search over 4 million jobs with visa salary and distance filters for Claude Cursor ChatGPT OpenClaw and Hermes swipe to apply in your AI app and save roles to a Worklittle account.
 
+- [MCPorter](https://github.com/openclaw/mcporter) - Official runtime and CLI for discovering authenticating invoking and composing HTTP and stdio MCP servers from scripts generated CLIs and agents. 🎖️
+
 ## Agents
 
 Agent orchestration, personas, and workspace customization.
+
+- [acpx](https://github.com/openclaw/acpx) - Official headless Agent Client Protocol client for persistent sessions one-shot runs permissions machine-readable output and flows across OpenClaw and other coding-agent adapters. 🎖️
+
+- [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
 
 - [Builderz Labs Mission Control](https://github.com/builderz-labs/mission-control) - Self-hosted cross-runtime control plane for dispatching reviewing and scheduling agent work while tracking OpenClaw sessions skills memory activity and spend.
 
@@ -221,9 +257,13 @@ Packaging, hosting, isolation, and secure remote operations.
 
 - [OpenClaw on AWS with Bedrock](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) - AWS sample CloudFormation deployment for running OpenClaw on EC2 with Amazon Bedrock IAM authentication SSM access monitoring and optional public ingress. 💵
 
+- [OpenClaw Railway Template](https://github.com/arjunkomath/openclaw-railway-template) - One-click Railway template with password-protected onboarding persistent state reverse-proxied Gateway access device approval recovery tools and automated upstream version updates. 💵
+
 - [OpenClaw Ansible](https://github.com/openclaw/openclaw-ansible) - Ansible-based deployment support. 🎖️
 
 - [Docker deployment](https://docs.openclaw.ai/install/docker) - Run OpenClaw in a containerized environment. 🎖️
+
+- [OpenClaw for Coolify](https://github.com/coollabsio/openclaw) - Maintained multi-architecture Docker images for running OpenClaw with persistent state authenticated proxying health checks optional browser automation and automated upstream updates.
 
 - [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw) - Reference stack for running OpenClaw and other supported agents inside NVIDIA OpenShell sandboxes with managed inference network policy snapshots and lifecycle operations.
 
@@ -267,6 +307,8 @@ Memory, session, context, and observability resources.
 
 - [Memory documentation](https://docs.openclaw.ai/concepts/memory) - Official memory context and persistence guidance. 🎖️
 
+- [Memory LanceDB Pro](https://github.com/CortexReach/memory-lancedb-pro) - Local-first OpenClaw memory plugin with LanceDB hybrid retrieval multi-scope isolation automatic capture recall a management CLI and optional reflection and dreaming flows.
+
 - [Honcho for OpenClaw](https://github.com/plastic-labs/openclaw-honcho) - Plastic Labs plugin that captures participant-scoped conversation memory in Honcho and injects cross-session context search and reasoning tools into OpenClaw.
 
 - [mem9](https://mem9.ai/openclaw-memory/) - Server-backed OpenClaw memory plugin for persistent recall across sessions machines and agents with hybrid search and a review dashboard.
@@ -276,6 +318,8 @@ Memory, session, context, and observability resources.
 ## Security
 
 Security policy, hardening, disclosure, and trust resources.
+
+- [OpenClaw CVE Tracker](https://github.com/jgamblin/OpenClawCVEs) - Automated public tracker that reconciles OpenClaw records from CVE List V5 GitHub advisories and the GitHub Advisory Database into inspectable datasets and dashboards.
 
 - [SpiceClaw](https://github.com/authzed/spiceclaw) - Proof-of-concept OpenClaw plugin using SpiceDB for explicit fine-grained tool grants and time-limited human-approved elevation.
 
@@ -296,8 +340,6 @@ Security policy, hardening, disclosure, and trust resources.
 - [CC Safety Net](https://github.com/kenryu42/cc-safety-net) - Local pre-execution guard that blocks destructive shell and file operations and common secret-access attempts through a native OpenClaw plugin with configurable offline policies.
 
 - [ClawSec](https://github.com/prompt-security/clawsec) - Security skill suite with signed advisory intelligence guarded installation checks configuration-drift detection and OpenClaw environment audits.
-
-- [GoPlus AgentGuard](https://github.com/GoPlusSecurity/agentguard) - Vendor-maintained guard that scans OpenClaw skills and plugins and evaluates tool calls against local policies with a trust registry and scheduled patrols.
 
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first security layer that inventories OpenClaw configuration channels skills and MCP servers and evaluates managed MCP package actions against policy with approvals and receipts.
 

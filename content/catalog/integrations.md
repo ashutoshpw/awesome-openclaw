@@ -9,6 +9,14 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · third-party · freemium · active`; last verified 2026-09-05. [repository](https://github.com/apify/apify-openclaw-plugin)
   - Risk: The API token grants Apify platform access and Actor runs can incur charges execute third-party automation and return untrusted scraped data; restrict tools and review Actor inputs.
 
+- [Composio for OpenClaw](https://github.com/ComposioHQ/openclaw-plugin) - Composio-maintained plugin that connects OpenClaw to hosted MCP tools for reading and acting across more than one thousand external applications.
+  - Metadata: `mcp-plugin · third-party · freemium · active`; last verified 2026-12-12. [repository](https://github.com/ComposioHQ/openclaw-plugin)
+  - Risk: A single Gateway-wide Composio OAuth identity can expose broad third-party data and create messages issues events tasks files and other records through hosted tools; connect only necessary apps apply least privilege require confirmation for consequential writes and isolate Gateways that serve untrusted users.
+
+- [Peekaboo](https://github.com/openclaw/Peekaboo) - Official macOS CLI menu-bar app and MCP server for screen capture accessibility inspection native UI automation and agent-driven multi-step workflows. 🎖️
+  - Metadata: `desktop-automation · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/Peekaboo)
+  - Risk: Screen Recording Accessibility and synthetic-input permissions expose desktop content and permit control of local applications while optional model credentials and captured images require protection; grant only required permissions and review automation targets.
+
 - [ZenRows for OpenClaw](https://github.com/ZenRows/openclaw-zenrows) - ZenRows-maintained plugin that connects OpenClaw to hosted web fetching extraction batch and browser-automation tools through the vendor MCP server.
   - Metadata: `mcp-plugin · third-party · freemium · watch`; last verified 2026-10-10. [repository](https://github.com/ZenRows/openclaw-zenrows)
   - Risk: OAuth or API credentials grant access to a metered hosted service and tools can fetch untrusted content drive remote browser sessions and create jobs that consume credits or affect external sites.
@@ -31,21 +39,49 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · third-party · free · active`; last verified 2026-09-05. [repository](https://github.com/Tencent/openclaw-weixin)
   - Risk: QR authorization stores reusable login credentials locally and the plugin can receive and send messages media and typing state through Tencent services; isolate accounts and sessions and protect tokens.
 
+- [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+  - Metadata: `integration · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/WecomTeam/wecom-openclaw-plugin)
+  - Risk: WeCom bot and agent credentials can expose enterprise chats contacts files mail calendars meetings and documents while tools can send messages and create update or delete business data; use pairing allowlists scoped accounts path restrictions and least privilege.
+
 ## Communication
 
 - [ClickClack](https://github.com/openclaw/clickclack) - Official self-hostable team chat for people bots and OpenClaw agents with web desktop CLI SDK and realtime API surfaces. 🎖️
   - Metadata: `companion-platform · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/clickclack)
   - Risk: ClickClack stores messages files identities bot tokens and agent activity and can send chat events webhooks and push notifications while optional hosted Postgres R2 and OpenClaw ID paths move data outside the host; restrict scopes harden public deployments and protect backups.
 
+- [imsg](https://github.com/openclaw/imsg) - Official macOS CLI and JSON-RPC bridge for reading watching and sending iMessage and SMS through the local Messages database and Messages app automation. 🎖️
+  - Metadata: `messaging-cli · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/imsg)
+  - Risk: Full Disk Access reveals message history contacts and attachments while Automation permits sends reactions and chat changes; advanced private-API features require disabling SIP and process injection so keep them off unless explicitly justified and isolate any copied Linux database.
+
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
   - Metadata: `voice-plugin · community · paid · active`; last verified 2026-10-31. [repository](https://github.com/TristanBrotherton/openclaw-voice-call-realtime)
   - Risk: Twilio and OpenAI credentials enable billable calls live audio DTMF transcripts recordings and optional calendar or Home Assistant changes through a public webhook; enforce caller verification spending limits consent and recording law retention controls and confirmation for consequential actions.
 
+- [wacli](https://github.com/openclaw/wacli) - Official scriptable WhatsApp client that pairs as a linked device and provides local SQLite sync search sending chat management multi-account and read-only automation modes. 🎖️
+  - Metadata: `messaging-cli · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/wacli)
+  - Risk: The linked-device session and local databases contain sensitive contacts chats and media while write commands can send messages change chat state and manage groups; use separate stores owner-only permissions and read-only mode and account for the unaffiliated WhatsApp Web protocol risk.
+
 ## Communication Archives
+
+- [discrawl](https://github.com/openclaw/discrawl) - Official local-first Discord crawler that archives guild history and recoverable desktop-cache messages in SQLite for offline search SQL and terminal browsing. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/discrawl)
+  - Risk: Discord bot credentials can read permitted guild history and archives may contain private messages member data and media; isolate the database review publication filters and keep tokens out of snapshots.
+
+- [imsgcrawl](https://github.com/openclaw/imsgcrawl) - Official read-only Apple Messages crawler that snapshots the local database into a searchable archive with bounded chat message and contact-export commands. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/imsgcrawl)
+  - Risk: Full Disk Access exposes private names addresses phone numbers message text attachments and local paths; keep source snapshots archives command output and exported contacts local unless every disclosure is explicitly approved.
+
+- [slacrawl](https://github.com/openclaw/slacrawl) - Official local-first Slack crawler that mirrors API exports or desktop-cache data into SQLite for search reporting read-only SQL and controlled archive sharing. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/slacrawl)
+  - Risk: Slack tokens can expose workspace channels threads DMs users and media while published archives can disclose retained content; separate visibility boundaries use least-privilege tokens and inspect snapshots before sharing.
 
 - [telecrawl](https://github.com/openclaw/telecrawl) - Official local-first Telegram Desktop archive CLI with offline search import media recovery and encrypted Git backup workflows. 🎖️
   - Metadata: `data-crawler · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/telecrawl)
   - Risk: Telegram desktop state messages contacts phone numbers media and encrypted backup identities are highly sensitive while restore can replace the archive and configured remotes can upload it; inspect destinations keep age keys separate and use read-only source mounts.
+
+- [wacrawl](https://github.com/openclaw/wacrawl) - Official read-only WhatsApp Desktop archive tool for importing searching slicing and backing up local message history with encrypted receipts. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/wacrawl)
+  - Risk: Local WhatsApp databases archives media and receipt keys contain sensitive conversations and identities while backup or git publication can export them; use read-only source access inspect destinations and protect encryption keys and snapshots.
 
 ## Hardware
 
@@ -89,6 +125,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `local-inference-platform · third-party · freemium · active`; last verified 2026-10-17. [repository](https://github.com/OpenCSGs/csglite)
   - Risk: Installers can fetch runtimes install OpenClaw modify provider profiles download large model weights and start local or LAN services; optional private-model and hosted-provider credentials require protection and non-loopback APIs clusters and third-party inference need explicit access and data-flow review.
 
+- [OpenClaw Scaleway Provider](https://github.com/scaleway/openclaw-provider) - Scaleway-maintained provider plugin that adds API-key onboarding live Generative APIs model discovery and model selection to OpenClaw.
+  - Metadata: `model-provider · third-party · freemium · watch`; last verified 2026-12-12. [repository](https://github.com/scaleway/openclaw-provider)
+  - Risk: The plugin runs inside OpenClaw and sends prompts media responses usage metadata and a project-scoped billable API key to Scaleway; protect and rotate the key review model licenses retention and regional processing set project budgets and verify live prices before use.
+
 - [Pollinations for OpenClaw](https://github.com/pollinations/openclaw) - Pollinations-maintained setup that installs a dedicated model-provider key live model catalog and media-generation skill into an existing OpenClaw deployment with rollback support.
   - Metadata: `model-provider · third-party · freemium · active`; last verified 2026-10-31. [repository](https://github.com/pollinations/openclaw)
   - Risk: Setup writes provider configuration and a dedicated API key while prompts media and usage are sent to a metered external service and the skill can generate or play files; set key budgets review live model pricing data handling and generated content and use the documented rollback when removing access.
@@ -107,6 +147,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `data-crawler · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/notcrawl)
   - Risk: Notion tokens desktop caches and MCP credentials can expose private pages comments databases users and signed asset URLs while publish or restore can export or replace archive data; use read-only sources inspect snapshots and keep credentials and archives private.
 
+- [photoscrawl](https://github.com/openclaw/photoscrawl) - Official macOS crawler that builds a local searchable evidence-backed SQLite archive from an Apple Photos library for agent context. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/photoscrawl)
+  - Risk: Photos access exposes private media timestamps locations faces OCR and derived metadata while optional remote model or embedding providers receive selected content; grant read-only access keep archives private and review every cloud data flow.
+
 ## Plugins
 
 - [OpenClaw Kitchen Sink](https://github.com/openclaw/kitchen-sink) - Official credential-free plugin fixture and readable boilerplate covering the public OpenClaw plugin API surface. 🎖️
@@ -123,8 +167,24 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · community · free · active`; last verified 2026-08-22. [repository](https://github.com/omarshahine/apple-pim)
   - Risk: macOS permissions can expose calendars reminders contacts and Mail plus optional Full Disk Access; the plugin can create update delete and send data so use restrictive profiles and egress allowlists.
 
+- [gog](https://github.com/openclaw/gogcli) - Official scriptable CLI for Google Workspace services with structured output scoped OAuth dry-run allowlists read-only MCP access and explicit write controls. 🎖️
+  - Metadata: `workspace-cli · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/gogcli)
+  - Risk: OAuth and service-account credentials can expose mail calendars files contacts and administrative data while write commands can send messages change resources or create backups; select minimal scopes use exact allowlists retain no-send or dry-run guards and protect keyring and backup destinations.
+
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
   - Metadata: `skill · community · free · active`; last verified 2026-10-31. [repository](https://github.com/keithvassallomt/openclaw-nextcloud)
   - Risk: The Nextcloud app password permits broad personal-data reads and selected writes including shares moves deletes and calendar or task changes; use a dedicated least-privilege account keep confirmations enabled protect exported results and retain server backups.
+
+## Smart Home
+
+- [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+  - Metadata: `home-assistant-addon · community · free · active`; last verified 2026-10-24. [repository](https://github.com/techartdev/OpenClawHomeAssistant)
+  - Risk: The add-on stores model and channel credentials inside persistent Home Assistant storage and can run skills browser automation and network commands; optional router SSH access and exposed Gateway or terminal endpoints can control devices and external systems so restrict permissions network reachability and backups.
+
+## Travel
+
+- [Trip.com trip-deals](https://github.com/Trip-com-Group/trip-deals-plugin) - Trip.com-maintained declarative plugin and remote MCP server for read-only hotel and flight search with results linking to Trip.com for booking.
+  - Metadata: `mcp-plugin · third-party · free · active`; last verified 2026-12-12. [repository](https://github.com/Trip-com-Group/trip-deals-plugin)
+  - Risk: Search requests send destination route dates traveler counts locale country and currency to the managed Trip.com endpoint and results contain affiliate links and dynamic or cached prices; avoid entering unnecessary personal data and verify terms fares and booking details on Trip.com.
 
 [Back to catalog index](index.md)
