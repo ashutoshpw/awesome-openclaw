@@ -9,6 +9,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · third-party · freemium · active`; last verified 2026-09-05. [repository](https://github.com/apify/apify-openclaw-plugin)
   - Risk: The API token grants Apify platform access and Actor runs can incur charges execute third-party automation and return untrusted scraped data; restrict tools and review Actor inputs.
 
+- [Composio for OpenClaw](https://github.com/ComposioHQ/openclaw-plugin) - Composio-maintained plugin that connects OpenClaw to hosted MCP tools for reading and acting across more than one thousand external applications.
+  - Metadata: `mcp-plugin · third-party · freemium · active`; last verified 2026-12-12. [repository](https://github.com/ComposioHQ/openclaw-plugin)
+  - Risk: A single Gateway-wide Composio OAuth identity can expose broad third-party data and create messages issues events tasks files and other records through hosted tools; connect only necessary apps apply least privilege require confirmation for consequential writes and isolate Gateways that serve untrusted users.
+
 - [Peekaboo](https://github.com/openclaw/Peekaboo) - Official macOS CLI menu-bar app and MCP server for screen capture accessibility inspection native UI automation and agent-driven multi-step workflows. 🎖️
   - Metadata: `desktop-automation · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/Peekaboo)
   - Risk: Screen Recording Accessibility and synthetic-input permissions expose desktop content and permit control of local applications while optional model credentials and captured images require protection; grant only required permissions and review automation targets.
@@ -34,6 +38,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
   - Metadata: `integration · third-party · free · active`; last verified 2026-09-05. [repository](https://github.com/Tencent/openclaw-weixin)
   - Risk: QR authorization stores reusable login credentials locally and the plugin can receive and send messages media and typing state through Tencent services; isolate accounts and sessions and protect tokens.
+
+- [WeCom for OpenClaw](https://github.com/WecomTeam/wecom-openclaw-plugin) - WeCom-maintained channel and business-capability plugin for messaging media documents sheets calendars meetings mail contacts and multi-account OpenClaw routing.
+  - Metadata: `integration · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/WecomTeam/wecom-openclaw-plugin)
+  - Risk: WeCom bot and agent credentials can expose enterprise chats contacts files mail calendars meetings and documents while tools can send messages and create update or delete business data; use pairing allowlists scoped accounts path restrictions and least privilege.
 
 ## Communication
 
@@ -83,6 +91,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `local-inference-platform · third-party · freemium · active`; last verified 2026-10-17. [repository](https://github.com/OpenCSGs/csglite)
   - Risk: Installers can fetch runtimes install OpenClaw modify provider profiles download large model weights and start local or LAN services; optional private-model and hosted-provider credentials require protection and non-loopback APIs clusters and third-party inference need explicit access and data-flow review.
 
+- [OpenClaw Scaleway Provider](https://github.com/scaleway/openclaw-provider) - Scaleway-maintained provider plugin that adds API-key onboarding live Generative APIs model discovery and model selection to OpenClaw.
+  - Metadata: `model-provider · third-party · freemium · watch`; last verified 2026-12-12. [repository](https://github.com/scaleway/openclaw-provider)
+  - Risk: The plugin runs inside OpenClaw and sends prompts media responses usage metadata and a project-scoped billable API key to Scaleway; protect and rotate the key review model licenses retention and regional processing set project budgets and verify live prices before use.
+
 - [Pollinations for OpenClaw](https://github.com/pollinations/openclaw) - Pollinations-maintained setup that installs a dedicated model-provider key live model catalog and media-generation skill into an existing OpenClaw deployment with rollback support.
   - Metadata: `model-provider · third-party · freemium · active`; last verified 2026-10-31. [repository](https://github.com/pollinations/openclaw)
   - Risk: Setup writes provider configuration and a dedicated API key while prompts media and usage are sent to a metered external service and the skill can generate or play files; set key budgets review live model pricing data handling and generated content and use the documented rollback when removing access.
@@ -114,5 +126,17 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [Nextcloud for OpenClaw](https://github.com/keithvassallomt/openclaw-nextcloud) - OpenClaw skill that exposes documented Nextcloud notes files calendars tasks contacts and Deck workflows with explicit confirmation tokens for destructive actions.
   - Metadata: `skill · community · free · active`; last verified 2026-10-31. [repository](https://github.com/keithvassallomt/openclaw-nextcloud)
   - Risk: The Nextcloud app password permits broad personal-data reads and selected writes including shares moves deletes and calendar or task changes; use a dedicated least-privilege account keep confirmations enabled protect exported results and retain server backups.
+
+## Smart Home
+
+- [OpenClaw Home Assistant Add-on](https://github.com/techartdev/OpenClawHomeAssistant) - Home Assistant add-on that runs OpenClaw inside Home Assistant OS with an Assist-compatible API persistent storage a web terminal and optional browser automation.
+  - Metadata: `home-assistant-addon · community · free · active`; last verified 2026-10-24. [repository](https://github.com/techartdev/OpenClawHomeAssistant)
+  - Risk: The add-on stores model and channel credentials inside persistent Home Assistant storage and can run skills browser automation and network commands; optional router SSH access and exposed Gateway or terminal endpoints can control devices and external systems so restrict permissions network reachability and backups.
+
+## Travel
+
+- [Trip.com trip-deals](https://github.com/Trip-com-Group/trip-deals-plugin) - Trip.com-maintained declarative plugin and remote MCP server for read-only hotel and flight search with results linking to Trip.com for booking.
+  - Metadata: `mcp-plugin · third-party · free · active`; last verified 2026-12-12. [repository](https://github.com/Trip-com-Group/trip-deals-plugin)
+  - Risk: Search requests send destination route dates traveler counts locale country and currency to the managed Trip.com endpoint and results contain affiliate links and dynamic or cached prices; avoid entering unnecessary personal data and verify terms fares and booking details on Trip.com.
 
 [Back to catalog index](index.md)
