@@ -31,6 +31,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `integration · community · free · active`; last verified 2026-08-12. [repository](https://github.com/AlexAnys/feishu-openclaw)
   - Risk: Channel credentials enable outbound messages and data access.
 
+- [Fluxer for OpenClaw](https://github.com/reisball/fluxer-for-openclaw) - Native Fluxer channel plugin for OpenClaw with multi-bot routing DMs attachments voice messages commands and per-account access controls.
+  - Metadata: `channel-plugin · community · free · active`; last verified 2026-12-05. [repository](https://github.com/reisball/fluxer-for-openclaw)
+  - Risk: Fluxer bot credentials can receive and send messages reactions voice and attachments and multi-account routing can expose content to the wrong community or agent; use pairing allowlists mention requirements dedicated bot identities and restricted media settings.
+
 - [OpenClaw QQ bot](https://github.com/tencent-connect/openclaw-qqbot) - QQ channel connector for OpenClaw.
   - Metadata: `integration · community · free · active`; last verified 2026-08-12. [repository](https://github.com/tencent-connect/openclaw-qqbot)
   - Risk: Messaging credentials and outbound delivery require review.
@@ -56,6 +60,10 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
   - Metadata: `voice-plugin · community · paid · active`; last verified 2026-10-31. [repository](https://github.com/TristanBrotherton/openclaw-voice-call-realtime)
   - Risk: Twilio and OpenAI credentials enable billable calls live audio DTMF transcripts recordings and optional calendar or Home Assistant changes through a public webhook; enforce caller verification spending limits consent and recording law retention controls and confirmation for consequential actions.
+
+- [Parakeet Local Dictation for OpenClaw](https://github.com/hannesrudolph/openclaw-nvidia-voice) - Community beta plugin for one-click local Parakeet speech-to-text dictation across macOS Windows and Linux.
+  - Metadata: `voice-plugin · community · free · watch`; last verified 2026-12-12. [repository](https://github.com/hannesrudolph/openclaw-nvidia-voice)
+  - Risk: Setup downloads and executes uv Python ffmpeg backends and large model weights and the plugin processes microphone audio through a shared local worker; review download sources disk and memory use local worker exposure and the separate licenses for Parakeet and optional Nemotron weights.
 
 - [wacli](https://github.com/openclaw/wacli) - Official scriptable WhatsApp client that pairs as a linked device and provides local SQLite sync search sending chat management multi-account and read-only automation modes. 🎖️
   - Metadata: `messaging-cli · official · free · active`; last verified 2026-11-07. [repository](https://github.com/openclaw/wacli)

@@ -39,6 +39,10 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 ## Development
 
+- [Beam](https://github.com/openclaw/beam) - Official CLI for reviewing cleaning and transferring coding-agent conversations into OpenClaw or other supported harnesses. 🎖️
+  - Metadata: `session-handoff · official · free · active`; last verified 2026-12-05. [repository](https://github.com/openclaw/beam)
+  - Risk: Beam reads local coding-session history and optional attachments then uploads reviewed packets to an authenticated Gateway; cleaning cannot guarantee removal of every secret or file metadata and release or continuation can start a new agent turn so inspect packets use least-privilege credentials and separate Gateways for isolation.
+
 - [ClawPatch](https://github.com/openclaw/clawpatch) - Official CLI that maps repositories into semantic feature slices and runs resumable agent-assisted review repair validation and pull-request workflows. 🎖️
   - Metadata: `developer-tool · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/clawpatch)
   - Risk: Configured coding-agent providers can read sensitive source execute validation commands modify files and with the separate open-pr command commit push and open pull requests; use trusted repositories read-only review sandboxes scoped credentials and explicit write review.

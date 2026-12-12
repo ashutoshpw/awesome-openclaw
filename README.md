@@ -65,6 +65,8 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Configuration](https://docs.openclaw.ai/gateway/configuration) - Configure models channels tools agents and Gateway behavior. 🎖️
 
+- [Beam](https://github.com/openclaw/beam) - Official CLI for reviewing cleaning and transferring coding-agent conversations into OpenClaw or other supported harnesses. 🎖️
+
 - [ClawPatch](https://github.com/openclaw/clawpatch) - Official CLI that maps repositories into semantic feature slices and runs resumable agent-assisted review repair validation and pull-request workflows. 🎖️
 
 - [ClawPDF](https://github.com/openclaw/clawpdf) - Official zero-runtime-dependency PDFium WebAssembly library and CLI for extracting text and rendering PDF pages for Node agents and browser bundles. 🎖️
@@ -143,6 +145,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [Feishu OpenClaw](https://github.com/AlexAnys/feishu-openclaw) - Feishu and Lark channel and integration plugin.
 
+- [Fluxer for OpenClaw](https://github.com/reisball/fluxer-for-openclaw) - Native Fluxer channel plugin for OpenClaw with multi-bot routing DMs attachments voice messages commands and per-account access controls.
+
 - [OpenClaw QQ bot](https://github.com/tencent-connect/openclaw-qqbot) - QQ channel connector for OpenClaw.
 
 - [WeChat for OpenClaw](https://github.com/Tencent/openclaw-weixin) - Tencent-maintained channel plugin that connects personal WeChat accounts to OpenClaw through QR authorization with media and multi-account support.
@@ -154,6 +158,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [imsg](https://github.com/openclaw/imsg) - Official macOS CLI and JSON-RPC bridge for reading watching and sending iMessage and SMS through the local Messages database and Messages app automation. 🎖️
 
 - [OpenClaw Voice Call Realtime](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) - OpenClaw plugin for inbound and outbound Twilio calls backed by OpenAI Realtime with transcripts call screening calendar and optional Home Assistant actions. 💵
+
+- [Parakeet Local Dictation for OpenClaw](https://github.com/hannesrudolph/openclaw-nvidia-voice) - Community beta plugin for one-click local Parakeet speech-to-text dictation across macOS Windows and Linux.
 
 - [wacli](https://github.com/openclaw/wacli) - Official scriptable WhatsApp client that pairs as a linked device and provides local SQLite sync search sending chat management multi-account and read-only automation modes. 🎖️
 
