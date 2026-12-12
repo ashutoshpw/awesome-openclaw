@@ -9,6 +9,11 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
   - Metadata: `workflow-engine · official · free · active`; last verified 2026-09-19. [repository](https://github.com/openclaw/lobster)
   - Risk: Workflows can invoke agents tools shell commands and external systems under a Gateway credential; review definitions and approval gates and set cost and output limits before unattended runs.
 
+## Benchmarks
+
+- [OpenClaw RTT](https://github.com/openclaw/openclaw-rtt) - Official continuously updated dashboard of channel Gateway RPC Control UI latency memory and release coverage across OpenClaw versions. 🎖️
+  - Metadata: `performance-dashboard · official · free · active`; last verified 2026-11-28. [repository](https://github.com/openclaw/openclaw-rtt)
+
 ## Channels
 
 - [Channels](https://docs.openclaw.ai/channels) - Connect OpenClaw to messaging services including WhatsApp Telegram Slack Discord Signal and iMessage. 🎖️
@@ -38,6 +43,14 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
   - Metadata: `session-handoff · official · free · active`; last verified 2026-12-05. [repository](https://github.com/openclaw/beam)
   - Risk: Beam reads local coding-session history and optional attachments then uploads reviewed packets to an authenticated Gateway; cleaning cannot guarantee removal of every secret or file metadata and release or continuation can start a new agent turn so inspect packets use least-privilege credentials and separate Gateways for isolation.
 
+- [ClawPatch](https://github.com/openclaw/clawpatch) - Official CLI that maps repositories into semantic feature slices and runs resumable agent-assisted review repair validation and pull-request workflows. 🎖️
+  - Metadata: `developer-tool · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/clawpatch)
+  - Risk: Configured coding-agent providers can read sensitive source execute validation commands modify files and with the separate open-pr command commit push and open pull requests; use trusted repositories read-only review sandboxes scoped credentials and explicit write review.
+
+- [ClawPDF](https://github.com/openclaw/clawpdf) - Official zero-runtime-dependency PDFium WebAssembly library and CLI for extracting text and rendering PDF pages for Node agents and browser bundles. 🎖️
+  - Metadata: `developer-tool · official · free · active`; last verified 2026-11-21. [repository](https://github.com/openclaw/clawpdf)
+  - Risk: Untrusted local or remote PDFs are parsed by bundled PDFium WebAssembly and HTTP downloads have no size cap unless explicitly configured; set byte image and page budgets isolate hostile documents avoid command-line passwords and treat extracted content as untrusted.
+
 - [ClawSweeper](https://github.com/openclaw/clawsweeper) - Official self-hostable maintenance bot for reviewing OpenClaw issues and pull requests and routing guarded repair close and automerge workflows. 🎖️
   - Metadata: `repository-maintenance · official · free · active`; last verified 2026-09-26. [repository](https://github.com/openclaw/clawsweeper)
   - Risk: Operators grant repository model and optional Cloudflare credentials and the service can publish reviews create repair branches close items and merge eligible pull requests; restrict target profiles preserve proposal and apply gates and test policies before enabling writes.
@@ -49,6 +62,14 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Crabpot](https://github.com/openclaw/crabpot) - Official compatibility dashboard and test harness that pins community plugins and probes them against current OpenClaw contracts before API drift reaches plugin authors. 🎖️
   - Metadata: `compatibility-dashboard · official · free · active`; last verified 2026-09-19. [repository](https://github.com/openclaw/crabpot)
   - Risk: Materializing fixtures fetches and executes third-party packages and some live probes need host state or credentials; use the published static reports for review and isolate local runtime probes and fixture updates.
+
+- [gitcrawl](https://github.com/openclaw/gitcrawl) - Official local-first GitHub issue and pull-request crawler with SQLite search clustering embeddings terminal browsing and portable or cloud archive modes. 🎖️
+  - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/gitcrawl)
+  - Risk: GitHub tokens can expose private repository discussions and optional model credentials send selected content for summaries or embeddings; protect local archives scope tokens and verify live state before acting.
+
+- [Octopool](https://github.com/openclaw/octopool) - Official shared GitHub read relay and Cloudflare cache that pools organization-authenticated identities for agents and command-line clients. 🎖️
+  - Metadata: `github-relay · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/octopool)
+  - Risk: The service holds GitHub App credentials and cached private API responses while deployment can modify Cloudflare resources; restrict repository installation scope protect service tokens configure cache policy and keep write actions outside the relay.
 
 ## Extensions
 
@@ -68,11 +89,6 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
   - Metadata: `documentation · official · unknown · active`; last verified 2026-08-12.
   - Risk: Provider credentials and usage costs require explicit review.
 
-## Monitoring
-
-- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Self-hosted offline monitoring dashboard for OpenClaw agents charting token usage per model session activity and 7-day trends.
-  - Metadata: `monitoring-dashboard · community · free · watch`; last verified 2026-10-13. [repository](https://github.com/flik2002/openclaw-monitor)
-
 ## Onboarding
 
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
@@ -82,5 +98,15 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Installation](https://docs.openclaw.ai/install) - Official installer package Docker Nix and platform deployment paths. 🎖️
   - Metadata: `documentation · official · free · active`; last verified 2026-08-12.
   - Risk: Installer commands change the local environment.
+
+## Testing
+
+- [Crabline](https://github.com/openclaw/crabline) - Official CLI with deterministic provider-shaped messaging mocks for testing OpenClaw channel plugins and round trips without live platform credentials. 🎖️
+  - Metadata: `qa-tool · official · free · active`; last verified 2026-11-28. [repository](https://github.com/openclaw/crabline)
+  - Risk: Fixture commands and script bridges execute local code and mocks cannot prove live provider behavior; bind servers to loopback protect optional webhook secrets and keep release lanes on real providers.
+
+- [Kova](https://github.com/openclaw/Kova) - Official runtime validation lab that runs release-shaped OpenClaw install upgrade gateway agent plugin TUI MCP browser and soak scenarios with structured evidence. 🎖️
+  - Metadata: `developer-tool · official · free · active`; last verified 2026-11-28. [repository](https://github.com/openclaw/Kova)
+  - Risk: Real runs provision disposable environments execute OpenClaw and external tooling and can use live provider credentials; inspect plans keep durable environments read-only control exhaustive runs and confirm cleanup or retained failure labs.
 
 [Back to catalog index](index.md)
