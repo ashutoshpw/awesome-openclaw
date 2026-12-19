@@ -9,6 +9,10 @@ Agent orchestration, personas, and workspace customization.
   - Metadata: `agent-protocol-client · official · free · watch`; last verified 2026-11-07. [repository](https://github.com/openclaw/acpx)
   - Risk: acpx launches and authenticates local agent CLIs can grant filesystem shell and external-service permissions and persists session and flow state; pin compatible adapters keep approval policies restrictive inspect flow actions and protect project and session data.
 
+- [agentbook](https://github.com/herval/agentbook) - Self-hosted page for following steering and coordinating OpenClaw and other coding-agent sessions with approvals tasks files routines and multi-agent handoffs.
+  - Metadata: `agent-control-plane · community · free · active`; last verified 2026-12-19. [repository](https://github.com/herval/agentbook)
+  - Risk: agentbook stores OpenClaw Gateway and device credentials reads conversations workspace files and routines and can start steer stop or approve sessions and write shared tasks files and pages; keep the page private use a least-privilege Gateway control history sharing and remote access and review self-updates before deployment.
+
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
   - Metadata: `multi-agent-platform · third-party · free · active`; last verified 2026-10-24. [repository](https://github.com/agentscope-ai/AgentTeams)
   - Risk: Installation deploys an AI gateway Matrix object storage containers and optional Kubernetes resources and holds model infrastructure and admin credentials; optional Docker socket access workers tool execution shared files and public Matrix exposure require strict tenant network storage and approval controls.

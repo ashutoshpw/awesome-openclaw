@@ -91,6 +91,12 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
   - Metadata: `data-crawler · official · free · active`; last verified 2026-11-14. [repository](https://github.com/openclaw/wacrawl)
   - Risk: Local WhatsApp databases archives media and receipt keys contain sensitive conversations and identities while backup or git publication can export them; use read-only source access inspect destinations and protect encryption keys and snapshots.
 
+## Development
+
+- [Babelfish](https://github.com/openclaw/babelfish) - Official plugin that imports and translates supported Claude Code Codex and Hermes plugins into native OpenClaw tools skills commands hooks middleware and MCP surfaces. 🎖️
+  - Metadata: `compatibility-plugin · official · free · active`; last verified 2026-12-19. [repository](https://github.com/openclaw/babelfish)
+  - Risk: Babelfish clones and inspects third-party repositories then can execute imported plugin code shell hooks tools middleware and MCP processes and rewrites generated manifests registries and skill directories; review and pin every source isolate untrusted imports and inspect unsupported behavior reports before enabling them.
+
 ## Hardware
 
 - [Clawgo](https://github.com/openclaw/clawgo) - Official minimal Linux and Raspberry Pi node client for OpenClaw Gateway pairing transcript events chat subscriptions local speech and optional channel delivery. 🎖️

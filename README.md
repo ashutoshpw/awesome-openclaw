@@ -87,6 +87,8 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Model providers](https://docs.openclaw.ai/concepts/model-providers) - Configure hosted and local model providers for OpenClaw. 🎖️
 
+- [Token Monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app and CLI that tracks OpenClaw token cost quota session project and model usage alongside more than 57 other AI tools.
+
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
 
 - [Installation](https://docs.openclaw.ai/install) - Official installer package Docker Nix and platform deployment paths. 🎖️
@@ -94,6 +96,8 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Crabline](https://github.com/openclaw/crabline) - Official CLI with deterministic provider-shaped messaging mocks for testing OpenClaw channel plugins and round trips without live platform credentials. 🎖️
 
 - [Kova](https://github.com/openclaw/Kova) - Official runtime validation lab that runs release-shaped OpenClaw install upgrade gateway agent plugin TUI MCP browser and soak scenarios with structured evidence. 🎖️
+
+- [OpenClaw E2E Test Suite](https://github.com/chrisbaker2000/openclaw-e2e) - Portable post-update validation suite for live OpenClaw Gateway deployments covering health configuration cron plugins memory channels runtime security context latency and custom providers.
 
 ## Directories
 
@@ -173,6 +177,8 @@ Plugins, channels, and integrations that connect OpenClaw to other systems.
 
 - [wacrawl](https://github.com/openclaw/wacrawl) - Official read-only WhatsApp Desktop archive tool for importing searching slicing and backing up local message history with encrypted receipts. 🎖️
 
+- [Babelfish](https://github.com/openclaw/babelfish) - Official plugin that imports and translates supported Claude Code Codex and Hermes plugins into native OpenClaw tools skills commands hooks middleware and MCP surfaces. 🎖️
+
 - [Clawgo](https://github.com/openclaw/clawgo) - Official minimal Linux and Raspberry Pi node client for OpenClaw Gateway pairing transcript events chat subscriptions local speech and optional channel delivery. 🎖️
 
 - [ESP OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Official ESP-IDF component and examples for running ESP32 boards as paired OpenClaw Nodes with reconnect command dispatch provisioning and room-node UI support. 🎖️
@@ -238,6 +244,8 @@ Model Context Protocol servers and adapters that can complement agent workflows.
 Agent orchestration, personas, and workspace customization.
 
 - [acpx](https://github.com/openclaw/acpx) - Official headless Agent Client Protocol client for persistent sessions one-shot runs permissions machine-readable output and flows across OpenClaw and other coding-agent adapters. 🎖️
+
+- [agentbook](https://github.com/herval/agentbook) - Self-hosted page for following steering and coordinating OpenClaw and other coding-agent sessions with approvals tasks files routines and multi-agent handoffs.
 
 - [AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Self-hostable coordination platform that runs OpenClaw managers and workers alongside other agent runtimes in Matrix rooms with shared files human intervention and Kubernetes control.
 
