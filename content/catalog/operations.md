@@ -89,6 +89,12 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
   - Metadata: `documentation · official · unknown · active`; last verified 2026-08-12.
   - Risk: Provider credentials and usage costs require explicit review.
 
+## Monitoring
+
+- [Token Monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app and CLI that tracks OpenClaw token cost quota session project and model usage alongside more than 57 other AI tools.
+  - Metadata: `usage-monitor · community · free · active`; last verified 2026-12-19. [repository](https://github.com/Javis603/token-monitor)
+  - Risk: Token Monitor reads local OpenClaw session databases and logs and optional provider-limit connectors and multi-device sync can transmit account labels summarized usage project attribution and opt-in titles; keep sync and title sharing off unless intended protect hub and provider credentials restrict local file access and verify release artifacts.
+
 ## Onboarding
 
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
@@ -108,5 +114,9 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Kova](https://github.com/openclaw/Kova) - Official runtime validation lab that runs release-shaped OpenClaw install upgrade gateway agent plugin TUI MCP browser and soak scenarios with structured evidence. 🎖️
   - Metadata: `developer-tool · official · free · active`; last verified 2026-11-28. [repository](https://github.com/openclaw/Kova)
   - Risk: Real runs provision disposable environments execute OpenClaw and external tooling and can use live provider credentials; inspect plans keep durable environments read-only control exhaustive runs and confirm cleanup or retained failure labs.
+
+- [OpenClaw E2E Test Suite](https://github.com/chrisbaker2000/openclaw-e2e) - Portable post-update validation suite for live OpenClaw Gateway deployments covering health configuration cron plugins memory channels runtime security context latency and custom providers.
+  - Metadata: `test-suite · community · free · active`; last verified 2026-12-19. [repository](https://github.com/chrisbaker2000/openclaw-e2e)
+  - Risk: Live checks can use SSH Docker Gateway channel memory and provider credentials and may send test messages create or exercise state and probe production services; use staging or dedicated test accounts protect the environment file review enabled sections and restrict host and container access.
 
 [Back to catalog index](index.md)
