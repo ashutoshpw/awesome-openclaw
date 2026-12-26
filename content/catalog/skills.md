@@ -25,6 +25,12 @@ Skill registries and guidance for extending OpenClaw capabilities.
   - Metadata: `official-project · official · free · active`; last verified 2026-08-12. [repository](https://github.com/openclaw/clawhub)
   - Risk: Review package behavior and registry metadata before installation.
 
+## Research
+
+- [Horizon](https://github.com/Thysrael/Horizon) - Agent skill for setting up and operating a self-hosted news pipeline with configurable source feeds editorial profiles and scheduled briefings.
+  - Metadata: `skill · community · free · active`; last verified 2026-12-26. [repository](https://github.com/Thysrael/Horizon)
+  - Risk: The skill runs shell and Python commands and uses configured model and source credentials; fetched content may reach model providers and optional email webhooks or GitHub Pages publish digests externally so scope keys review sources and confirm delivery settings before scheduling.
+
 ## Smart Home
 
 - [Tuya Smart Control](https://github.com/tuya/tuya-openclaw-skills) - Tuya-maintained OpenClaw skill for querying and controlling supported smart-home devices and receiving device events through the Tuya end-user cloud API.

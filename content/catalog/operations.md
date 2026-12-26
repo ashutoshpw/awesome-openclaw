@@ -89,6 +89,12 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
   - Metadata: `documentation · official · unknown · active`; last verified 2026-08-12.
   - Risk: Provider credentials and usage costs require explicit review.
 
+## Monitoring
+
+- [Soulsteads Agent Manager](https://github.com/soulsteads/soulsteads-agent-manager) - Self-hosted console for inventorying OpenClaw and other agent runtimes across enrolled machines and checking which agents share a Gateway before restarting it.
+  - Metadata: `fleet-console · community · free · watch`; last verified 2026-12-26. [repository](https://github.com/soulsteads/soulsteads-agent-manager)
+  - Risk: The console uses operator credentials and optional SSH keys; enrolled node policies can authorize native config checks and service restarts that may interrupt multiple agents so keep the console private pin SSH host keys and start with observation-only policies.
+
 ## Onboarding
 
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️

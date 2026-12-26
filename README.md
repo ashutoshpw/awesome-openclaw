@@ -87,6 +87,8 @@ Documentation for installing, configuring, and operating an OpenClaw Gateway.
 
 - [Model providers](https://docs.openclaw.ai/concepts/model-providers) - Configure hosted and local model providers for OpenClaw. 🎖️
 
+- [Soulsteads Agent Manager](https://github.com/soulsteads/soulsteads-agent-manager) - Self-hosted console for inventorying OpenClaw and other agent runtimes across enrolled machines and checking which agents share a Gateway before restarting it.
+
 - [Getting started](https://docs.openclaw.ai/start/getting-started) - Recommended path from installation to a first working assistant. 🎖️
 
 - [Installation](https://docs.openclaw.ai/install) - Official installer package Docker Nix and platform deployment paths. 🎖️
@@ -126,6 +128,8 @@ Skill registries and guidance for extending OpenClaw capabilities.
 - [ClawHub skills](https://clawhub.ai/skills) - Browse published community skills and inspect their metadata before installation.
 
 - [ClawHub source](https://github.com/openclaw/clawhub) - CLI and registry source for searching inspecting and installing skills. 🎖️
+
+- [Horizon](https://github.com/Thysrael/Horizon) - Agent skill for setting up and operating a self-hosted news pipeline with configurable source feeds editorial profiles and scheduled briefings.
 
 - [Tuya Smart Control](https://github.com/tuya/tuya-openclaw-skills) - Tuya-maintained OpenClaw skill for querying and controlling supported smart-home devices and receiving device events through the Tuya end-user cloud API.
 

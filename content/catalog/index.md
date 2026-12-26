@@ -4,9 +4,9 @@
 Structured catalog records are stored in [data/catalog.csv](../../data/catalog.csv) and published here with metadata, verification dates, and risk notes.
 
 - [Official](./official.md) - 7 records. Primary project resources maintained by OpenClaw.
-- [Operations](./operations.md) - 21 records. Documentation for installing, configuring, and operating an OpenClaw Gateway.
+- [Operations](./operations.md) - 22 records. Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Directories](./directories.md) - 8 records. Deeper community-maintained catalogs for focused discovery.
-- [Skills](./skills.md) - 5 records. Skill registries and guidance for extending OpenClaw capabilities.
+- [Skills](./skills.md) - 6 records. Skill registries and guidance for extending OpenClaw capabilities.
 - [Integrations](./integrations.md) - 43 records. Plugins, channels, and integrations that connect OpenClaw to other systems.
 - [MCP](./mcp.md) - 5 records. Model Context Protocol servers and adapters that can complement agent workflows.
 - [Agents](./agents.md) - 6 records. Agent orchestration, personas, and workspace customization.
