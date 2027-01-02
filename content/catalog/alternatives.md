@@ -17,4 +17,10 @@ Related and alternative personal-agent projects.
   - Metadata: `alternative · third-party · free · active`; last verified 2026-08-12. [repository](https://github.com/jlia0/tinyclaw)
   - Risk: Alternative agents may access local files and external systems.
 
+## Runtimes
+
+- [OpenClaw.NET](https://github.com/clawdotnet/openclaw.net) - Independent self-hosted .NET agent runtime with an AgentQi desktop companion and documented compatibility with OpenClaw skills and selected plugin APIs.
+  - Metadata: `alternative-runtime · community · free · watch`; last verified 2027-01-02. [repository](https://github.com/clawdotnet/openclaw.net)
+  - Risk: The Gateway can store provider and channel credentials load plugin code and send messages or make tool calls; scope credentials and keep the Gateway private and review the AOT versus JIT compatibility limits and unsigned Windows and macOS release archives before installing.
+
 [Back to catalog index](index.md)

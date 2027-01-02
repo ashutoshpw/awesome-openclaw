@@ -9,6 +9,12 @@ Primary project resources maintained by OpenClaw.
   - Metadata: `official-project · official · free · active`; last verified 2026-08-12. [repository](https://github.com/openclaw/openclaw)
   - Risk: Gateway tools can access local data and external services.
 
+## Development
+
+- [Carapace](https://github.com/openclaw/carapace) - Official framework-neutral CSS tokens themes and UI primitives for building OpenClaw web interfaces with an optional Tailwind adapter and chart helper. 🎖️
+  - Metadata: `design-system · official · free · active`; last verified 2027-01-02. [repository](https://github.com/openclaw/carapace)
+  - Risk: The CSS-only path needs no Gateway credentials; the optional chart helper executes JavaScript in the consumer page so pin the package and review opt-in modules before bundling.
+
 ## Documentation
 
 - [OpenClaw documentation](https://docs.openclaw.ai) - Official documentation for installation configuration channels tools and operations. 🎖️
