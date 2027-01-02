@@ -37,6 +37,8 @@ Primary project resources maintained by OpenClaw.
 
 - [OpenClaw](https://github.com/openclaw/openclaw) - Core open-source personal AI assistant and Gateway. 🎖️
 
+- [Carapace](https://github.com/openclaw/carapace) - Official framework-neutral CSS tokens themes and UI primitives for building OpenClaw web interfaces with an optional Tailwind adapter and chart helper. 🎖️
+
 - [OpenClaw documentation](https://docs.openclaw.ai) - Official documentation for installation configuration channels tools and operations. 🎖️
 
 - [OpenClaw showcase](https://docs.openclaw.ai/start/showcase) - Official examples showing what people are building with OpenClaw. 🎖️
@@ -388,6 +390,8 @@ Related and alternative personal-agent projects.
 - [NanoClaw](https://github.com/qwibitai/nanoclaw) - Lightweight alternative architecture for personal agents.
 
 - [tinyclaw](https://github.com/jlia0/tinyclaw) - Minimal OpenClaw-inspired agent implementation.
+
+- [OpenClaw.NET](https://github.com/clawdotnet/openclaw.net) - Independent self-hosted .NET agent runtime with an AgentQi desktop companion and documented compatibility with OpenClaw skills and selected plugin APIs.
 
 ## Practical playbooks
 

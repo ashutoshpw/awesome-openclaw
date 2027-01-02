@@ -3,7 +3,7 @@
 
 Structured catalog records are stored in [data/catalog.csv](../../data/catalog.csv) and published here with metadata, verification dates, and risk notes.
 
-- [Official](./official.md) - 7 records. Primary project resources maintained by OpenClaw.
+- [Official](./official.md) - 8 records. Primary project resources maintained by OpenClaw.
 - [Operations](./operations.md) - 22 records. Documentation for installing, configuring, and operating an OpenClaw Gateway.
 - [Directories](./directories.md) - 8 records. Deeper community-maintained catalogs for focused discovery.
 - [Skills](./skills.md) - 6 records. Skill registries and guidance for extending OpenClaw capabilities.
@@ -15,4 +15,4 @@ Structured catalog records are stored in [data/catalog.csv](../../data/catalog.c
 - [Memory](./memory.md) - 16 records. Memory, session, context, and observability resources.
 - [Security](./security.md) - 14 records. Security policy, hardening, disclosure, and trust resources.
 - [Community](./community.md) - 4 records. Support, learning, issue tracking, and release resources.
-- [Alternatives](./alternatives.md) - 3 records. Related and alternative personal-agent projects.
+- [Alternatives](./alternatives.md) - 4 records. Related and alternative personal-agent projects.
